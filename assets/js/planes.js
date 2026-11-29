@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const storeButtons = document.querySelectorAll('.store-badge-card');
 
   storeButtons.forEach((btn) => {
+    if (btn.hasAttribute('data-download-cta')) return;
     btn.addEventListener('click', (e) => {
       e.preventDefault();
       mostrarAvisoProximamente();
