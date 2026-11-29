@@ -89,11 +89,12 @@
     }
   });
 
-  /* ---------- Botones de descarga de app (Próximamente) ---------- */
+  /* ---------- Botones de descarga de app (Prototipo Figma) ---------- */
+  var DOWNLOAD_PROTOTYPE_URL = 'https://www.figma.com/proto/9JLcwsK0tOrRLQ5u706LNC/SilveraCalm-%C2%B7-Prototipo-m%C3%B3vil-v2?node-id=1-2&p=f&t=I3ZSB7uPTDG2yvUH-0&scaling=min-zoom&content-scaling=fixed&page-id=1%3A2&starting-point-node-id=7%3A23&show-proto-sidebar=1&fuid=1498170759160796326';
   document.querySelectorAll('[data-download-cta]').forEach(function (el) {
     el.addEventListener('click', function (e) {
       e.preventDefault();
-      openModal('downloadModal');
+      window.open(DOWNLOAD_PROTOTYPE_URL, '_blank', 'noopener');
     });
   });
 
