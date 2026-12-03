@@ -4687,6 +4687,15 @@ body.modal-open {
   margin: 0;
 }
 
+.sc-video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  background: #000;
+}
+
 /* 4. Misión, Visión y Valores */
 .sc-id-head {
   display: flex;
