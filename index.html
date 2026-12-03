@@ -603,15 +603,10 @@
 
         <div class="sc-video-layout" data-reveal>
           <div class="sc-video-stage">
-            <!-- Espacio reservado para insertar el video pitch (<video> o <iframe>) próximamente -->
-            <div class="sc-video-placeholder" role="region" aria-label="Espacio reservado para el video pitch de SilveraCalm">
-              <div class="sc-video-badge">Video Pitch · Próximamente</div>
-              <div class="sc-video-play-icon" aria-hidden="true">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              </div>
-              <h3>Espacio preparado para el video de presentación</h3>
-              <p>Aquí se integrará el video pitch oficial donde el equipo presenta la solución, la validación en Lima y la demostración de SilveraCalm.</p>
-            </div>
+            <video class="sc-video-player" controls preload="metadata" playsinline poster="assets/video/elevator-pitch-poster.jpg" aria-label="Elevator pitch de SilveraCalm">
+              <source src="assets/video/elevator-pitch.mp4" type="video/mp4">
+              Tu navegador no soporta video HTML5.
+            </video>
           </div>
 
           <aside class="sc-video-companion" aria-label="Guía rápida del video con Silvio">
